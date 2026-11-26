@@ -154,15 +154,15 @@ ul{ list-style:none; margin:0; padding:0; }
   min-height:100svh;
   display:flex;
   align-items:center;
-  justify-content:space-between;
-  gap:48px;
+  justify-content:flex-start;
+  gap:clamp(32px, 6vw, 96px);
   padding:64px var(--gutter) 96px;
-  flex-wrap:wrap;
 }
 
 .hero-copy{
-  flex:1 1 460px;
-  max-width:600px;
+  flex:1 1 58%;
+  max-width:760px;
+  min-width:0;
   padding-top:96px;
 }
 
@@ -251,26 +251,6 @@ ul{ list-style:none; margin:0; padding:0; }
 .cta:hover .cta-label{ background:rgba(227,168,136,0.08); gap:14px; }
 .arrow{ color:var(--accent); }
 
-.hero-portrait{
-  flex:1 1 380px;
-  display:flex;
-  justify-content:center;
-  align-items:center;
-}
-.portrait-ring{
-  width:min(480px, 90vw);
-  aspect-ratio:1/1;
-  border-radius:50%;
-  overflow:hidden;
-  background:radial-gradient(circle at 35% 30%, #4a4a52, #17171c 70%);
-  box-shadow:0 0 0 1px var(--border);
-}
-.portrait-ring img{
-  width:100%; height:100%;
-  object-fit:cover;
-  display:block;
-}
-
 /* ===================================================
    section stubs (02–05, will be built out next)
    =================================================== */
@@ -342,7 +322,7 @@ ul{ list-style:none; margin:0; padding:0; }
   grid-template-columns:repeat(3, minmax(0,1fr));
   gap:14px;
   margin-top:36px;
-  max-width:900px;
+  width:100%;
   padding:0;
 }
 .skills-grid li{
@@ -403,7 +383,7 @@ ul{ list-style:none; margin:0; padding:0; }
   grid-template-columns:repeat(auto-fill, minmax(280px, 1fr));
   gap:22px;
   margin-top:40px;
-  max-width:1100px;
+  width:100%;
 }
  
 .project-card{
@@ -547,7 +527,7 @@ ul{ list-style:none; margin:0; padding:0; }
   grid-template-columns:repeat(auto-fit, minmax(220px, 1fr));
   gap:16px;
   margin-top:32px;
-  max-width:1100px;
+  width:100%;
 }
 .writeup-card{
   display:flex;
@@ -622,7 +602,7 @@ ul{ list-style:none; margin:0; padding:0; }
   grid-template-columns:repeat(2, minmax(0, 1fr));
   gap:14px;
   margin-top:32px;
-  max-width:900px;
+  width:100%;
 }
 .beyond-card{
   position:relative;
